@@ -10,17 +10,20 @@ export default function Vision() {
   ];
 
   return (
-    <section className="relative py-32 px-6 bg-black overflow-hidden">
+    <section className="relative py-32 px-6">
+      {/* Connecting Line */}
+      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-px h-full bg-gradient-to-b from-blue-900/0 via-blue-500/20 to-blue-900/0"></div>
+
       {/* Subtle Gradient Background */}
       <div className="absolute top-0 right-0 w-1/2 h-full bg-gradient-to-l from-blue-900/10 to-transparent pointer-events-none"></div>
       <div className="absolute bottom-0 left-0 w-[500px] h-[500px] bg-blue-600/5 rounded-full blur-[100px] pointer-events-none"></div>
 
       <div className="max-w-6xl mx-auto relative z-10">
         <div className="reveal text-center mb-20">
-          <h2 className="text-4xl md:text-5xl font-bold mb-6 text-white">
+          <h2 className="text-4xl md:text-5xl font-bold mb-6 text-white bg-black/50 inline-block px-4 backdrop-blur-sm">
             Beyond Training
           </h2>
-          <p className="text-3xl md:text-4xl font-light text-blue-100">
+          <p className="text-3xl md:text-4xl font-light text-blue-100 bg-black/50 inline-block px-4 backdrop-blur-sm">
             Building <span className="text-blue-500 font-semibold text-glow">Spatial Intelligence</span> for Every Industry.
           </p>
         </div>

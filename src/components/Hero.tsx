@@ -21,14 +21,12 @@ export default function Hero() {
   }, []);
 
   return (
-    <section className="relative min-h-screen flex items-center justify-center overflow-hidden bg-black">
-      {/* Enhanced Ambient Glows */}
-      <div className="absolute top-[-10%] left-1/2 -translate-x-1/2 w-[600px] h-[600px] bg-blue-600/20 rounded-full blur-[150px] pointer-events-none animate-pulse-slow"></div>
-      <div className="absolute bottom-[-10%] left-[-10%] w-[500px] h-[500px] bg-blue-900/20 rounded-full blur-[120px] pointer-events-none"></div>
-      <div className="absolute bottom-[-10%] right-[-10%] w-[500px] h-[500px] bg-blue-900/20 rounded-full blur-[120px] pointer-events-none"></div>
-
-      {/* Subtle Grid Overlay */}
-      <div className="absolute inset-0 bg-grid-pattern opacity-20 pointer-events-none"></div>
+    <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
+      {/* INTENSE Hero-Specific Glows - Kept as requested */}
+      <div className="absolute top-1/4 left-1/4 w-[600px] h-[600px] bg-blue-600/20 rounded-full blur-[150px] animate-pulse-slow opacity-60 pointer-events-none"></div>
+      <div className="absolute bottom-1/4 right-1/4 w-[600px] h-[600px] bg-blue-500/20 rounded-full blur-[150px] animate-pulse-slow delay-1000 opacity-60 pointer-events-none"></div>
+      
+      {/* Grid Overlay Removed */}
 
       <div className="relative z-10 max-w-7xl mx-auto px-6 text-center flex flex-col justify-center h-full py-20">
         <div className="reveal space-y-8 mb-12">

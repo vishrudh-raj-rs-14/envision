@@ -2,7 +2,7 @@ import { Lightbulb } from 'lucide-react';
 
 export default function Footer() {
   return (
-    <footer className="relative py-12 px-6 bg-black border-t border-blue-900/20">
+    <footer className="relative py-12 px-6 border-t border-blue-900/20">
       <div className="max-w-7xl mx-auto">
         <div className="text-center">
           <h3 className="text-2xl font-bold mb-4 text-white tracking-tight">

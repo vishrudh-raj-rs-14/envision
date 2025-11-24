@@ -2,21 +2,24 @@ import { BarChart3, Calculator } from 'lucide-react';
 
 export default function Impact() {
   return (
-    <section className="relative py-32 px-6 bg-black overflow-hidden">
+    <section className="relative py-32 px-6">
+      {/* Connecting Line */}
+      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-px h-full bg-gradient-to-b from-blue-900/0 via-blue-500/20 to-blue-900/0"></div>
+
       {/* Ambient Glow */}
       <div className="absolute bottom-0 left-0 w-[600px] h-[600px] bg-blue-900/10 rounded-full blur-[150px] pointer-events-none"></div>
 
       <div className="max-w-6xl mx-auto relative z-10">
         <div className="reveal text-center mb-20">
           <div className="flex items-center justify-center gap-5 mb-8 flex-wrap">
-            <div className="p-4 glass-card rounded-full">
+            <div className="p-4 glass-card rounded-full bg-black/50 backdrop-blur-md">
               <BarChart3 className="w-8 h-8 text-blue-500" />
             </div>
-            <h2 className="text-4xl md:text-5xl font-bold text-white">
+            <h2 className="text-4xl md:text-5xl font-bold text-white bg-black/50 inline-block px-4 backdrop-blur-sm">
               Measure Every Motion.
             </h2>
           </div>
-          <p className="text-3xl md:text-4xl font-light text-blue-500 text-glow opacity-90">
+          <p className="text-3xl md:text-4xl font-light text-blue-500 text-glow opacity-90 bg-black/50 inline-block px-4 backdrop-blur-sm">
             Monetize Every Minute.
           </p>
         </div>

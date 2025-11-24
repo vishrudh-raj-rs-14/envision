@@ -11,23 +11,29 @@ import Traction from './components/Traction';
 import Team from './components/Team';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
+import Background from './components/Background';
+import MouseFollower from './components/MouseFollower';
 
 function App() {
   return (
-    <div className="min-h-screen bg-black text-white">
-      <Hero />
-      <Problem />
-      <Vision />
-      <Industries />
-      <Platform />
-      <Technology />
-      <Market />
-      <WhyUs />
-      <Impact />
-      <Traction />
-      <Team />
-      <Contact />
-      <Footer />
+    <div className="min-h-screen bg-black text-white relative cursor-none">
+      <MouseFollower />
+      <Background />
+      <div className="relative z-10 cursor-auto">
+        <Hero />
+        <Problem />
+        <Vision />
+        <Industries />
+        <Platform />
+        <Technology />
+        <Market />
+        <WhyUs />
+        <Impact />
+        <Traction />
+        <Team />
+        <Contact />
+        <Footer />
+      </div>
     </div>
   );
 }

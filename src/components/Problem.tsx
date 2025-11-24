@@ -2,21 +2,24 @@ import { AlertTriangle, Search } from 'lucide-react';
 
 export default function Problem() {
   return (
-    <section className="relative py-32 px-6 bg-black overflow-hidden">
+    <section className="relative py-32 px-6">
+      {/* Connecting Line */}
+      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-px h-full bg-gradient-to-b from-blue-900/0 via-blue-500/20 to-blue-900/0"></div>
+
       {/* Ambient Glow */}
       <div className="absolute top-1/2 right-[-10%] w-[400px] h-[400px] bg-blue-900/10 rounded-full blur-[100px] pointer-events-none"></div>
 
       <div className="max-w-5xl mx-auto relative z-10">
         <div className="reveal flex items-center justify-center gap-5 mb-10">
-          <div className="p-4 glass-card rounded-full">
+          <div className="p-4 glass-card rounded-full bg-black/50 backdrop-blur-md">
             <AlertTriangle className="w-10 h-10 text-blue-500 animate-pulse-slow" />
           </div>
-          <h2 className="text-4xl md:text-6xl font-bold text-white tracking-tight">
+          <h2 className="text-4xl md:text-6xl font-bold text-white tracking-tight bg-black/50 inline-block px-4 backdrop-blur-sm">
             $366B Lost Every Year
           </h2>
         </div>
 
-        <p className="reveal delay-100 text-2xl text-blue-400 text-center mb-20 font-medium text-glow">
+        <p className="reveal delay-100 text-2xl text-blue-400 text-center mb-20 font-medium text-glow bg-black/50 inline-block w-full backdrop-blur-sm py-2">
           to Training Inefficiency.
         </p>
 

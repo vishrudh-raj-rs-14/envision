@@ -10,19 +10,22 @@ export default function Market() {
   ];
 
   return (
-    <section className="relative py-32 px-6 bg-black overflow-hidden">
+    <section className="relative py-32 px-6">
+      {/* Connecting Line */}
+      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-px h-full bg-gradient-to-b from-blue-900/0 via-blue-500/20 to-blue-900/0"></div>
+
       {/* Ambient Glow */}
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-blue-900/5 rounded-full blur-[150px] pointer-events-none"></div>
 
       <div className="max-w-7xl mx-auto relative z-10">
         <div className="reveal text-center mb-20">
-          <div className="flex items-center justify-center gap-4 mb-6">
+          <div className="flex items-center justify-center gap-4 mb-6 bg-black/50 inline-flex px-6 py-2 rounded-full backdrop-blur-sm border border-white/5">
             <TrendingUp className="w-10 h-10 text-blue-600" />
             <h2 className="text-4xl md:text-5xl font-bold text-white">
               A $41B Global Market
             </h2>
           </div>
-          <p className="text-2xl font-light text-blue-400/90">
+          <p className="text-2xl font-light text-blue-400/90 bg-black/50 inline-block px-4 backdrop-blur-sm">
             and MENA Leads the Way.
           </p>
         </div>

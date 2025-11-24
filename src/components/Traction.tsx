@@ -9,18 +9,24 @@ export default function Traction() {
   ];
 
   return (
-    <section className="relative py-32 px-6 bg-black overflow-hidden">
+    <section className="relative py-32 px-6">
+      {/* Connecting Line */}
+      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-px h-full bg-gradient-to-b from-blue-900/0 via-blue-500/20 to-blue-900/0"></div>
+
+      {/* Ambient Glow */}
+      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-blue-600/5 rounded-full blur-[100px] pointer-events-none"></div>
+
       <div className="max-w-6xl mx-auto relative z-10">
         <div className="reveal text-center mb-20">
           <div className="flex items-center justify-center gap-5 mb-6">
-            <div className="p-3 glass-card rounded-full">
+            <div className="p-3 glass-card rounded-full bg-black/50 backdrop-blur-md">
               <Rocket className="w-8 h-8 text-blue-500" />
             </div>
-            <h2 className="text-4xl md:text-5xl font-bold text-white">
+            <h2 className="text-4xl md:text-5xl font-bold text-white bg-black/50 inline-block px-4 backdrop-blur-sm">
               Traction & Roadmap
             </h2>
           </div>
-          <p className="text-2xl font-light text-blue-200/80">
+          <p className="text-2xl font-light text-blue-200/80 bg-black/50 inline-block px-4 backdrop-blur-sm">
             From Prototype to Pilot to Production.
           </p>
         </div>

@@ -13,16 +13,19 @@ export default function Technology() {
   ];
 
   return (
-    <section className="relative py-32 px-6 bg-black overflow-hidden">
+    <section className="relative py-32 px-6">
+      {/* Connecting Line */}
+      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-px h-full bg-gradient-to-b from-blue-900/0 via-blue-500/20 to-blue-900/0"></div>
+
       {/* Ambient Glows */}
       <div className="absolute bottom-0 right-0 w-[500px] h-[500px] bg-blue-900/10 rounded-full blur-[120px] pointer-events-none"></div>
 
       <div className="max-w-7xl mx-auto relative z-10">
         <div className="reveal text-center mb-20">
-          <h2 className="text-4xl md:text-5xl font-bold mb-6 text-white">
+          <h2 className="text-4xl md:text-5xl font-bold mb-6 text-white bg-black/50 inline-block px-4 backdrop-blur-sm">
             Spatial Precision
           </h2>
-          <p className="text-2xl font-light text-gray-400">Powered by <span className="text-blue-500 font-semibold text-glow">AI</span>.</p>
+          <p className="text-2xl font-light text-gray-400 bg-black/50 inline-block px-4 backdrop-blur-sm">Powered by <span className="text-blue-500 font-semibold text-glow">AI</span>.</p>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-20">

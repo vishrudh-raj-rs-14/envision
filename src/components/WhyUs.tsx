@@ -10,16 +10,19 @@ export default function WhyUs() {
   ];
 
   return (
-    <section className="relative py-32 px-6 bg-black overflow-hidden">
+    <section className="relative py-32 px-6">
+      {/* Connecting Line */}
+      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-px h-full bg-gradient-to-b from-blue-900/0 via-blue-500/20 to-blue-900/0"></div>
+
       {/* Ambient Glow */}
       <div className="absolute top-0 left-0 w-full h-full bg-gradient-to-b from-transparent via-blue-900/5 to-transparent pointer-events-none"></div>
 
       <div className="max-w-6xl mx-auto relative z-10">
         <div className="reveal text-center mb-20">
-          <h2 className="text-4xl md:text-5xl font-bold mb-6 text-white">
+          <h2 className="text-4xl md:text-5xl font-bold mb-6 text-white bg-black/50 inline-block px-4 backdrop-blur-sm">
             Why ENViSiON XR
           </h2>
-          <p className="text-2xl font-light text-blue-200/80">
+          <p className="text-2xl font-light text-blue-200/80 bg-black/50 inline-block px-4 backdrop-blur-sm">
             AI Inside. Spatial Everywhere. Results Measured.
           </p>
         </div>
