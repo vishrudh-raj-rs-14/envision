@@ -19,41 +19,7 @@ export default function Background() {
 
   return (
     <div className="fixed inset-0 z-0 pointer-events-none overflow-hidden">
-      {/* Drifting Lines Layer - Minimal & Spaced */}
-      {driftingLines.map((line) => (
-        <div
-          key={line.id}
-          // Combine movement animation (scan) with opacity animation (appear-disappear)
-          className={`absolute bg-blue-500/30 animate-appear-disappear ${
-            line.type === 'h' 
-              ? 'w-full h-[1px] animate-scan-vertical'  // Horizontal line moves vertically
-              : 'h-full w-[1px] animate-scan-horizontal' // Vertical line moves horizontally
-          }`}
-          style={{
-            [line.type === 'h' ? 'top' : 'left']: `${line.pos}%`,
-            // We can't easily set distinct durations for multiple animations in pure Tailwind/CSS class string without custom CSS.
-            // But 'animate-appear-disappear' is defined in config.
-            // To make them run independently, we can nest divs or use specific style properties if supported.
-            // Here, we'll apply the scan duration to the main animation style, and let the fade inherit or use a wrapper.
-            // ACTUALLY: Tailwind's 'animate-' classes overwrite 'animation' property.
-            // To mix animations, we should wrap the line in a container that handles movement, 
-            // while the inner line handles fading.
-          }}
-        >
-           {/* Inner div handles the Fading */}
-           <div 
-             className="w-full h-full bg-blue-500/30 animate-appear-disappear"
-             style={{ animationDuration: `${line.fadeDuration}s` }}
-           />
-        </div>
-      ))}
-      
-      {/* 
-         Correction: The above logic with nested div is better.
-         Outer div: Positions and Moves (Drifts)
-         Inner div: Fades In and Out
-      */}
-      
+      {/* Drifting Lines Layer - Minimal & Spaced with Subtle Opacity */}
       {driftingLines.map((line) => (
         <div
           key={line.id}
@@ -70,10 +36,10 @@ export default function Background() {
         >
           {/* Inner element that actually contains the visible line and fades */}
           <div 
-            className="w-full h-full bg-blue-500/30 animate-appear-disappear"
+            className="w-full h-full bg-blue-500/8 animate-appear-disappear"
             style={{ 
               animationDuration: `${line.fadeDuration}s`,
-              animationDelay: `${line.delay}s` // Sync start or random
+              animationDelay: `${line.delay}s`
             }} 
           />
         </div>
